@@ -1,0 +1,313 @@
+
+/* Global settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Creative mathematical background */
+body {
+    font-family: Arial, sans-serif;
+    color: #f1f5f9;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+
+    background:
+        linear-gradient(
+            rgba(148, 163, 184, 0.06) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(148, 163, 184, 0.06) 1px,
+            transparent 1px
+        ),
+        radial-gradient(
+            circle at 15% 20%,
+            rgba(20, 184, 166, 0.25),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 85% 80%,
+            rgba(139, 92, 246, 0.25),
+            transparent 40%
+        ),
+        linear-gradient(135deg, #0f172a, #172554);
+
+    background-size:
+        35px 35px,
+        35px 35px,
+        auto,
+        auto,
+        auto;
+
+    background-attachment: fixed;
+}
+
+/* Glassmorphism container */
+.container {
+    width: 100%;
+    max-width: 540px;
+    padding: 32px;
+    background: rgba(30, 41, 59, 0.8);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    border-radius: 24px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+/* Gradient heading */
+h1 {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 10px;
+    background: linear-gradient(90deg, #5eead4, #93c5fd);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Subtitle */
+.subtitle {
+    color: #94a3b8;
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Range inputs container */
+.range-inputs {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+/* Individual input group */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Input labels */
+.input-group label {
+    color: #cbd5e1;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Number inputs */
+.input-group input {
+    width: 100%;
+    padding: 14px;
+    background: rgba(15, 23, 42, 0.8);
+    color: #f1f5f9;
+    border: 1px solid #475569;
+    border-radius: 10px;
+    font-size: 17px;
+    outline: none;
+    transition: 0.25s;
+}
+
+/* Input placeholder */
+.input-group input::placeholder {
+    color: #64748b;
+}
+
+/* Focused input */
+.input-group input:focus {
+    border-color: #2dd4bf;
+    box-shadow: 0 0 12px rgba(45, 212, 191, 0.2);
+}
+
+/* Invalid input */
+.input-group input.error {
+    border-color: #fb7185;
+    background: rgba(244, 63, 94, 0.08);
+}
+
+/* Validation message */
+.error-message {
+    color: #fb7185;
+    font-size: 13px;
+    min-height: 18px;
+    margin: 12px 0;
+}
+
+/* Gradient action button */
+.find-btn {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(90deg, #2dd4bf, #38bdf8);
+    color: #0f172a;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(45, 212, 191, 0.2);
+    transition: 0.25s;
+}
+
+/* Button hover effect */
+.find-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 25px rgba(45, 212, 191, 0.4);
+}
+
+/* Button pressed state */
+.find-btn:active {
+    transform: translateY(0);
+}
+
+/* Results summary */
+.summary {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 26px 0;
+}
+
+/* Selected range card */
+.summary-card {
+    background: rgba(139, 92, 246, 0.12);
+    border: 1px solid rgba(139, 92, 246, 0.25);
+    border-radius: 14px;
+    padding: 20px 10px;
+    text-align: center;
+}
+
+/* Prime count card */
+.count-card {
+    background: rgba(20, 184, 166, 0.12);
+    border: 1px solid rgba(20, 184, 166, 0.25);
+}
+
+/* Summary card labels */
+.summary-card p {
+    color: #94a3b8;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+/* Summary card values */
+.summary-card span {
+    color: #c4b5fd;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* Prime count value */
+#prime-count {
+    color: #5eead4;
+}
+
+/* Results section */
+.results-section {
+    border-top: 1px solid rgba(148, 163, 184, 0.2);
+    padding-top: 22px;
+}
+
+/* Results heading */
+.results-section h2 {
+    font-size: 17px;
+    color: #e2e8f0;
+    margin-bottom: 18px;
+}
+
+/* Prime numbers grid */
+.prime-list {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    max-height: 280px;
+    overflow-y: auto;
+    padding: 4px;
+    scrollbar-width: thin;
+    scrollbar-color: #475569 transparent;
+}
+
+/* Individual prime number card */
+.prime-item {
+    background: linear-gradient(
+        135deg,
+        rgba(20, 184, 166, 0.18),
+        rgba(56, 189, 248, 0.08)
+    );
+    color: #5eead4;
+    border: 1px solid rgba(45, 212, 191, 0.25);
+    border-radius: 10px;
+    padding: 14px 4px;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 700;
+    transition: 0.2s;
+    animation: appear 0.35s ease-out;
+}
+
+/* Prime number hover effect */
+.prime-item:hover {
+    background: rgba(20, 184, 166, 0.3);
+    border-color: #2dd4bf;
+    transform: translateY(-2px);
+    box-shadow: 0 0 12px rgba(45, 212, 191, 0.2);
+}
+
+/* Prime number appearance animation */
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Empty state message */
+.empty-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #94a3b8;
+    font-size: 14px;
+    padding: 35px 10px;
+}
+
+/* Keyboard accessibility */
+.find-btn:focus-visible {
+    outline: 2px solid #5eead4;
+    outline-offset: 4px;
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+    .container {
+        padding: 24px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .prime-list {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .summary-card span {
+        font-size: 23px;
+    }
+}

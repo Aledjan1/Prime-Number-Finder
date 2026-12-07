@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prime Number Finder</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Prime Number Finder</h1>
+      <p class="subtitle">Discover prime numbers within a range</p>
+
+      <!-- Range inputs -->
+      <div class="range-inputs">
+        <div class="input-group">
+          <label for="from-input">From</label>
+          <input
+            type="number"
+            id="from-input"
+            min="1"
+            max="1000"
+            placeholder="1"
+          />
+        </div>
+
+        <div class="input-group">
+          <label for="to-input">To</label>
+          <input
+            type="number"
+            id="to-input"
+            min="1"
+            max="1000"
+            placeholder="1000"
+          />
+        </div>
+      </div>
+
+      <!-- Validation message -->
+      <p id="error-message" class="error-message"></p>
+
+      <!-- Find prime numbers button -->
+      <button id="find-btn" class="find-btn">Find Prime Numbers</button>
+
+      <!-- Results summary -->
+      <div class="summary">
+        <div class="summary-card count-card">
+          <p>Prime numbers found</p>
+          <span id="prime-count">0</span>
+        </div>
+
+        <div class="summary-card">
+          <p>Selected range</p>
+          <span id="selected-range">—</span>
+        </div>
+      </div>
+
+      <!-- Prime numbers section -->
+      <section class="results-section">
+        <h2>Prime numbers</h2>
+
+        <div id="prime-list" class="prime-list">
+          <p id="empty-state" class="empty-state">
+            Your prime numbers will appear here.
+          </p>
+        </div>
+      </section>
+    </main>
+    <script src="index.js" defer></script>
+  </body>
+</html>
