@@ -62,6 +62,8 @@ I also improved my understanding of input validation, boolean variables, mathema
 
 ## Live Demo 
 
+https://aledjan1.github.io/Prime-Number-Finder/
+
 Focus: Nested Loops, Break, Continue and DOM Manipulation.
 
 This project is part of my structured JavaScript learning journey, focused on strengthening programming fundamentals through practical projects.
